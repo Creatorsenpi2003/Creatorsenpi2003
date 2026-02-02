@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Ipsit:
 🔭Building real-world software projects with a focus on backend systems, security, and AI-assisted applications.<br>👯 Impactful projects in AI/ML, backend development, system design, and security.<br>🤝 System design, scalable architectures, and production-grade engineering practices.<br>🌱 DSA, AI/ML fundamentals, and building robust, scalable software systems.<br>💬 Java, backend fundamentals, project building, and using AI as a tool<br>⚡ I care more about how systems scale and fail than just making them work
 
 
